@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "bd-coffee-app",
+    "slug": "bd-coffee-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "extra": {
+      "eas": {
+        "projectId": "7d0d5c84-1827-4f3a-b78a-a8da40a3446a"
+      }
+    },
+    "android": {
+      "package": "com.bdcoffee.bdcoffeeapp"
+    }
+  }
+}
